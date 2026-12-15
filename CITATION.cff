@@ -1,7 +1,7 @@
 {
   "cff-version": "1.2.0",
   "type": "dataset",
-  "title": "《德宗景皇帝梓宮並押槓銜名單》（日本國文學研究資料館藏 200016615） / Register of Names and Titles for the Guangxu Emperor’s Coffin Procession (National Institute of Japanese Literature, 200016615)",
+  "title": "《德宗景皇帝梓宮並押槓銜名單》(日本國文學研究資料館藏 200016615) / Register of Names and Titles for the Guangxu Emperor's Coffin Procession (National Institute of Japanese Literature, 200016615)",
   "version": "0.2.0",
   "message": "Cite this transcription version and its source canvas or column identifier.",
   "authors": [
@@ -23,6 +23,28 @@
       ],
       "url": "https://kokusho.nijl.ac.jp/biblio/200016615",
       "doi": "10.20730/200016615"
+    }
+  ],
+  "keywords": [
+    "光緒帝",
+    "梓宮奉移",
+    "清代喪儀",
+    "銜名單",
+    "八旗",
+    "紅欄寫本",
+    "Guangxu Emperor",
+    "Imperial Funerary Rites",
+    "Funeral Processions",
+    "Qing Officialdom",
+    "Eight Banners",
+    "Manuscript Studies"
+  ],
+  "doi": "10.5281/zenodo.25220252",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.25220251",
+      "description": "Zenodo series DOI for all versions"
     }
   ]
 }
