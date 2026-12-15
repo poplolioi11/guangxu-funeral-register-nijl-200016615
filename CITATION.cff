@@ -1,0 +1,28 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "《德宗景皇帝梓宮並押槓銜名單》（日本國文學研究資料館藏 200016615） / Register of Names and Titles for the Guangxu Emperor’s Coffin Procession (National Institute of Japanese Literature, 200016615)",
+  "version": "0.2.0",
+  "message": "Cite this transcription version and its source canvas or column identifier.",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "references": [
+    {
+      "type": "catalogue",
+      "title": "徳宗景皇帝梓宮並押槓銜名單：館藏著錄",
+      "authors": [
+        {
+          "name": "日本國文學研究資料館"
+        }
+      ],
+      "url": "https://kokusho.nijl.ac.jp/biblio/200016615",
+      "doi": "10.20730/200016615"
+    }
+  ]
+}
